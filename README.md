@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-11-30` **tinyhumansai/rsi-ralph** · [Record the five advisories that need upstream releases](https://github.com/tinyhumansai/rsi-ralph/pull/111)
+- `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(swarm): run seats on process harnesses](https://github.com/tinyhumansai/rsi-ralph/pull/109)
+- `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(gateway): serve the Messages and Responses APIs](https://github.com/tinyhumansai/rsi-ralph/pull/108)
+- `2026-11-30` **tinyhumansai/rsi-ralph** · [chore(vendor): bump tinyhivemind submodule to main (328b9246)](https://github.com/tinyhumansai/rsi-ralph/pull/107)
+- `2026-11-30` **tinyhumansai/rsi-ralph** · [Fix main's coverage gate and the advisories a lockfile bump can clear](https://github.com/tinyhumansai/rsi-ralph/pull/110)
 - `2026-11-27` **tinyhumansai/tinyhivemind** · [Give ACP seats their prompt on a session's first turn](https://github.com/tinyhumansai/tinyhivemind/pull/144)
 - `2026-11-27` **tinyhumansai/tinyhivemind** · [Start a hive's seats on their harness processes](https://github.com/tinyhumansai/tinyhivemind/pull/143)
 - `2026-11-27` **tinyhumansai/tinyhivemind** · [Run hive seats on OpenClaw through a shared Gateway](https://github.com/tinyhumansai/tinyhivemind/pull/142)
-- `2026-11-27` **tinyhumansai/tinyhivemind** · [Test lead-only delegation across harnesses](https://github.com/tinyhumansai/tinyhivemind/pull/141)
-- `2026-11-27` **tinyhumansai/tinyhivemind** · [Run hive seats on Claude Code and Codex over ACP, beside OpenHuman](https://github.com/tinyhumansai/tinyhivemind/pull/140)
-- `2026-11-12` **tinyhumansai/tinyagents** · [fix(agent_loop): grant one deliver-first turn when a no-progress guard halts](https://github.com/tinyhumansai/tinyagents/pull/588)
-- `2026-11-05` **tinyhumansai/openhuman** · [feat(sandbox): configure agent37 box CPU and memory](https://github.com/tinyhumansai/openhuman/pull/8551)
-- `2026-11-05` **tinyhumansai/openhuman** · [Fix agent37 sandbox routing, constraints, template, egress, and cleanup](https://github.com/tinyhumansai/openhuman/pull/8545)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
