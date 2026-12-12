@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-11` **tinyhumansai/litmas** · [Prove by cases at an if on unknowns](https://github.com/tinyhumansai/litmas/pull/112)
+- `2026-12-11` **tinyhumansai/litmas** · [Search further for proofs, with no new rule](https://github.com/tinyhumansai/litmas/pull/109)
+- `2026-12-11` **tinyhumansai/litmas** · [Prove that what a reaction uses up never runs out](https://github.com/tinyhumansai/litmas/pull/107)
+- `2026-12-11` **tinyhumansai/litmas** · [Prove what lasts through smooth motion and sudden events](https://github.com/tinyhumansai/litmas/pull/101)
 - `2026-11-30` **tinyhumansai/rsi-ralph** · [Record the five advisories that need upstream releases](https://github.com/tinyhumansai/rsi-ralph/pull/111)
 - `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(swarm): run seats on process harnesses](https://github.com/tinyhumansai/rsi-ralph/pull/109)
 - `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(gateway): serve the Messages and Responses APIs](https://github.com/tinyhumansai/rsi-ralph/pull/108)
 - `2026-11-30` **tinyhumansai/rsi-ralph** · [chore(vendor): bump tinyhivemind submodule to main (328b9246)](https://github.com/tinyhumansai/rsi-ralph/pull/107)
-- `2026-11-30` **tinyhumansai/rsi-ralph** · [Fix main's coverage gate and the advisories a lockfile bump can clear](https://github.com/tinyhumansai/rsi-ralph/pull/110)
-- `2026-11-27` **tinyhumansai/tinyhivemind** · [Give ACP seats their prompt on a session's first turn](https://github.com/tinyhumansai/tinyhivemind/pull/144)
-- `2026-11-27` **tinyhumansai/tinyhivemind** · [Start a hive's seats on their harness processes](https://github.com/tinyhumansai/tinyhivemind/pull/143)
-- `2026-11-27` **tinyhumansai/tinyhivemind** · [Run hive seats on OpenClaw through a shared Gateway](https://github.com/tinyhumansai/tinyhivemind/pull/142)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
