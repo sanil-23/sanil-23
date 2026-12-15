@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
-- `2026-12-14` **tinyhumansai/totum** · [Document the kinds of value and the command](https://github.com/tinyhumansai/totum/pull/136)
-- `2026-12-11` **tinyhumansai/totum** · [Prove by cases at an if on unknowns](https://github.com/tinyhumansai/totum/pull/112)
-- `2026-12-11` **tinyhumansai/totum** · [Search further for proofs, with no new rule](https://github.com/tinyhumansai/totum/pull/109)
-- `2026-12-11` **tinyhumansai/totum** · [Prove that what a reaction uses up never runs out](https://github.com/tinyhumansai/totum/pull/107)
-- `2026-12-11` **tinyhumansai/totum** · [Prove what lasts through smooth motion and sudden events](https://github.com/tinyhumansai/totum/pull/101)
-- `2026-11-30` **tinyhumansai/rsi-ralph** · [Record the five advisories that need upstream releases](https://github.com/tinyhumansai/rsi-ralph/pull/111)
-- `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(swarm): run seats on process harnesses](https://github.com/tinyhumansai/rsi-ralph/pull/109)
-- `2026-11-30` **tinyhumansai/rsi-ralph** · [feat(gateway): serve the Messages and Responses APIs](https://github.com/tinyhumansai/rsi-ralph/pull/108)
+- `2026-12-15` **tinyhumansai/totum** · [Complete the laws of Pascal, Gay-Lussac, Joule, and Beer and Lambert](https://github.com/tinyhumansai/totum/pull/217)
+- `2026-12-15` **tinyhumansai/totum** · [Refuse True and False wherever the library counts](https://github.com/tinyhumansai/totum/pull/216)
+- `2026-12-15` **tinyhumansai/totum** · [Let mix weigh molecules by their electrons where all are listed](https://github.com/tinyhumansai/totum/pull/215)
+- `2026-12-15` **tinyhumansai/totum** · [Write a known whole as one qubit and the rest in matched pairs](https://github.com/tinyhumansai/totum/pull/214)
+- `2026-12-15` **tinyhumansai/totum** · [Add flat wells and their limit, a spike](https://github.com/tinyhumansai/totum/pull/213)
+- `2026-12-15` **tinyhumansai/totum** · [Restore what the merges lost, and make main pass](https://github.com/tinyhumansai/totum/pull/218)
+- `2026-12-15` **tinyhumansai/totum** · [Keep choices in the claim that made them](https://github.com/tinyhumansai/totum/pull/210)
+- `2026-12-15` **tinyhumansai/totum** · [Let what counts down divide by what changes](https://github.com/tinyhumansai/totum/pull/211)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
