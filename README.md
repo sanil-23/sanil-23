@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-16` **tinyhumansai/totum** · [Print one text for one statement, however it is proved](https://github.com/tinyhumansai/totum/pull/220)
+- `2026-12-16` **tinyhumansai/totum** · [Keep what Totum asks itself out of a theorem's text](https://github.com/tinyhumansai/totum/pull/221)
 - `2026-12-15` **tinyhumansai/totum** · [Complete the laws of Pascal, Gay-Lussac, Joule, and Beer and Lambert](https://github.com/tinyhumansai/totum/pull/217)
 - `2026-12-15` **tinyhumansai/totum** · [Refuse True and False wherever the library counts](https://github.com/tinyhumansai/totum/pull/216)
 - `2026-12-15` **tinyhumansai/totum** · [Let mix weigh molecules by their electrons where all are listed](https://github.com/tinyhumansai/totum/pull/215)
 - `2026-12-15` **tinyhumansai/totum** · [Write a known whole as one qubit and the rest in matched pairs](https://github.com/tinyhumansai/totum/pull/214)
 - `2026-12-15` **tinyhumansai/totum** · [Add flat wells and their limit, a spike](https://github.com/tinyhumansai/totum/pull/213)
 - `2026-12-15` **tinyhumansai/totum** · [Restore what the merges lost, and make main pass](https://github.com/tinyhumansai/totum/pull/218)
-- `2026-12-15` **tinyhumansai/totum** · [Keep choices in the claim that made them](https://github.com/tinyhumansai/totum/pull/210)
-- `2026-12-15` **tinyhumansai/totum** · [Let what counts down divide by what changes](https://github.com/tinyhumansai/totum/pull/211)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
