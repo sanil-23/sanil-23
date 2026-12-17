@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-17` **tinyhumansai/problems-of-life** · [Preserve comments and docstrings in formal goals](https://github.com/tinyhumansai/problems-of-life/pull/98)
+- `2026-12-17` **tinyhumansai/problems-of-life** · [feat(formalize): let an open goal say where a motion starts](https://github.com/tinyhumansai/problems-of-life/pull/89)
+- `2026-12-17` **tinyhumansai/totum** · [Say that a motion may end first unless all of it is followed](https://github.com/tinyhumansai/totum/pull/226)
+- `2026-12-17` **tinyhumansai/totum** · [Put e to a power and a log in for other formulas](https://github.com/tinyhumansai/totum/pull/225)
+- `2026-12-17` **tinyhumansai/totum** · [Prove what bodies that pull on each other keep](https://github.com/tinyhumansai/totum/pull/224)
+- `2026-12-17` **tinyhumansai/totum** · [Scale a vector or matrix by a formula on its left](https://github.com/tinyhumansai/totum/pull/223)
 - `2026-12-16` **tinyhumansai/totum** · [Print one text for one statement, however it is proved](https://github.com/tinyhumansai/totum/pull/220)
 - `2026-12-16` **tinyhumansai/totum** · [Keep what Totum asks itself out of a theorem's text](https://github.com/tinyhumansai/totum/pull/221)
-- `2026-12-15` **tinyhumansai/totum** · [Complete the laws of Pascal, Gay-Lussac, Joule, and Beer and Lambert](https://github.com/tinyhumansai/totum/pull/217)
-- `2026-12-15` **tinyhumansai/totum** · [Refuse True and False wherever the library counts](https://github.com/tinyhumansai/totum/pull/216)
-- `2026-12-15` **tinyhumansai/totum** · [Let mix weigh molecules by their electrons where all are listed](https://github.com/tinyhumansai/totum/pull/215)
-- `2026-12-15` **tinyhumansai/totum** · [Write a known whole as one qubit and the rest in matched pairs](https://github.com/tinyhumansai/totum/pull/214)
-- `2026-12-15` **tinyhumansai/totum** · [Add flat wells and their limit, a spike](https://github.com/tinyhumansai/totum/pull/213)
-- `2026-12-15` **tinyhumansai/totum** · [Restore what the merges lost, and make main pass](https://github.com/tinyhumansai/totum/pull/218)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
