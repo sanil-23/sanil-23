@@ -34,6 +34,7 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-19` **tinyhumansai/totum** · [Require a fixed rate for eventually, as happens does](https://github.com/tinyhumansai/totum/pull/250)
 - `2026-12-18` **tinyhumansai/totum** · [Add the returns goal type, with its proofs written and checked](https://github.com/tinyhumansai/totum/pull/253)
 - `2026-12-18` **tinyhumansai/totum** · [Revert the returns goal type, to unblock a release](https://github.com/tinyhumansai/totum/pull/252)
 - `2026-12-18` **tinyhumansai/totum** · [Add returns goal type for cyclic processes](https://github.com/tinyhumansai/totum/pull/244)
@@ -41,7 +42,6 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 - `2026-12-18` **tinyhumansai/totum** · [Add exact variants of electrostatics functions for formal goals](https://github.com/tinyhumansai/totum/pull/246)
 - `2026-12-18` **tinyhumansai/totum** · [Add eventually goal type for asymptotic limits](https://github.com/tinyhumansai/totum/pull/245)
 - `2026-12-18` **tinyhumansai/problems-of-life** · [Auto-add conditions on moving quantities to throughout](https://github.com/tinyhumansai/problems-of-life/pull/105)
-- `2026-12-18` **tinyhumansai/problems-of-life** · [feat(formalize): register exp, log, sin, cos and add force_exact/potential_energy_exact](https://github.com/tinyhumansai/problems-of-life/pull/107)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
