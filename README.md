@@ -34,6 +34,7 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-20` **tinyhumansai/problems-of-life** · [feat(formalize): let an open goal hold a definite integral](https://github.com/tinyhumansai/problems-of-life/pull/133)
 - `2026-12-19` **tinyhumansai/totum** · [Require a fixed rate for eventually, as happens does](https://github.com/tinyhumansai/totum/pull/250)
 - `2026-12-18` **tinyhumansai/totum** · [Add the returns goal type, with its proofs written and checked](https://github.com/tinyhumansai/totum/pull/253)
 - `2026-12-18` **tinyhumansai/totum** · [Revert the returns goal type, to unblock a release](https://github.com/tinyhumansai/totum/pull/252)
@@ -41,7 +42,6 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 - `2026-12-18` **tinyhumansai/totum** · [Revert the eventually goal (#245) until it requires a uniform rate](https://github.com/tinyhumansai/totum/pull/249)
 - `2026-12-18` **tinyhumansai/totum** · [Add exact variants of electrostatics functions for formal goals](https://github.com/tinyhumansai/totum/pull/246)
 - `2026-12-18` **tinyhumansai/totum** · [Add eventually goal type for asymptotic limits](https://github.com/tinyhumansai/totum/pull/245)
-- `2026-12-18` **tinyhumansai/problems-of-life** · [Auto-add conditions on moving quantities to throughout](https://github.com/tinyhumansai/problems-of-life/pull/105)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
