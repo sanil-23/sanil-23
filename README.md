@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-23` **tinyhumansai/toolrouter** · [Point the plugins and editor configs at toolrouter ^0.7.0](https://github.com/tinyhumansai/toolrouter/pull/19)
+- `2026-12-23` **tinyhumansai/toolrouter** · [0.7.0](https://github.com/tinyhumansai/toolrouter/pull/18)
+- `2026-12-23` **tinyhumansai/toolrouter** · [gateway: route_task takes a short task and labelled values](https://github.com/tinyhumansai/toolrouter/pull/17)
 - `2026-12-22` **tinyhumansai/toolrouter** · [0.6.1](https://github.com/tinyhumansai/toolrouter/pull/16)
 - `2026-12-22` **tinyhumansai/toolrouter** · [Takeover keeps sign-ins, and the gateway can sign in to Google's servers](https://github.com/tinyhumansai/toolrouter/pull/15)
 - `2026-12-22` **tinyhumansai/toolrouter** · [Adapters: send local time with its offset, not UTC](https://github.com/tinyhumansai/toolrouter/pull/14)
 - `2026-12-22` **tinyhumansai/toolrouter** · [route_task: ask for the app, every value and exact names](https://github.com/tinyhumansai/toolrouter/pull/13)
 - `2026-12-22` **tinyhumansai/toolrouter** · [OpenClaw: keep the router's tools visible](https://github.com/tinyhumansai/toolrouter/pull/12)
-- `2026-12-22` **tinyhumansai/toolrouter** · [takeover: one failed restore no longer stops the rest](https://github.com/tinyhumansai/toolrouter/pull/4)
-- `2026-12-22` **tinyhumansai/toolrouter** · [CI: run the Python tests](https://github.com/tinyhumansai/toolrouter/pull/3)
-- `2026-12-22` **tinyhumansai/toolrouter** · [Fix what broke in live integration tests: Python key, CrewAI, OpenClaw skill](https://github.com/tinyhumansai/toolrouter/pull/2)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
