@@ -34,6 +34,7 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-24` **tinyhumansai/problems-of-life** · [feat(formalize): let an open goal differentiate, with partial and field](https://github.com/tinyhumansai/problems-of-life/pull/149)
 - `2026-12-23` **tinyhumansai/toolrouter** · [Point the plugins and editor configs at toolrouter ^0.7.0](https://github.com/tinyhumansai/toolrouter/pull/19)
 - `2026-12-23` **tinyhumansai/toolrouter** · [0.7.0](https://github.com/tinyhumansai/toolrouter/pull/18)
 - `2026-12-23` **tinyhumansai/toolrouter** · [gateway: route_task takes a short task and labelled values](https://github.com/tinyhumansai/toolrouter/pull/17)
@@ -41,7 +42,6 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 - `2026-12-22` **tinyhumansai/toolrouter** · [Takeover keeps sign-ins, and the gateway can sign in to Google's servers](https://github.com/tinyhumansai/toolrouter/pull/15)
 - `2026-12-22` **tinyhumansai/toolrouter** · [Adapters: send local time with its offset, not UTC](https://github.com/tinyhumansai/toolrouter/pull/14)
 - `2026-12-22` **tinyhumansai/toolrouter** · [route_task: ask for the app, every value and exact names](https://github.com/tinyhumansai/toolrouter/pull/13)
-- `2026-12-22` **tinyhumansai/toolrouter** · [OpenClaw: keep the router's tools visible](https://github.com/tinyhumansai/toolrouter/pull/12)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
