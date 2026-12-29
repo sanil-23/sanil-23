@@ -34,14 +34,14 @@ Also: [tinytools](https://github.com/tinyhumansai/tinytools) · [tinyartifacts](
 ### 🛰️ Recently shipped
 
 <!-- RECENT:START -->
+- `2026-12-29` **tinyhumansai/toolrouter** · [Release 0.8.1](https://github.com/tinyhumansai/toolrouter/pull/25)
+- `2026-12-29` **tinyhumansai/toolrouter** · [Start the gateway in projects that only allow pnpm](https://github.com/tinyhumansai/toolrouter/pull/24)
+- `2026-12-29` **tinyhumansai/toolrouter** · [Point the plugins and editor configs at toolrouter ^0.8.0](https://github.com/tinyhumansai/toolrouter/pull/23)
+- `2026-12-29` **tinyhumansai/toolrouter** · [Release 0.8.0](https://github.com/tinyhumansai/toolrouter/pull/22)
+- `2026-12-29` **tinyhumansai/toolrouter** · [Count savings under the connected app's name, not "mcp"](https://github.com/tinyhumansai/toolrouter/pull/21)
 - `2026-12-29` **tinyhumansai/toolrouter** · [Agents pick ToolRouter by themselves; count searches and tool runs](https://github.com/tinyhumansai/toolrouter/pull/20)
 - `2026-12-28` **tinyhumansai/problems-of-life** · [Let a black hole's own law satisfy the astronomy topic](https://github.com/tinyhumansai/problems-of-life/pull/155)
 - `2026-12-24` **tinyhumansai/totum** · [Read the events of a motion with its statement, so its words still say that it jumps](https://github.com/tinyhumansai/totum/pull/896)
-- `2026-12-24` **tinyhumansai/problems-of-life** · [feat(formalize): let an open goal differentiate, with partial and field](https://github.com/tinyhumansai/problems-of-life/pull/149)
-- `2026-12-23` **tinyhumansai/toolrouter** · [Point the plugins and editor configs at toolrouter ^0.7.0](https://github.com/tinyhumansai/toolrouter/pull/19)
-- `2026-12-23` **tinyhumansai/toolrouter** · [0.7.0](https://github.com/tinyhumansai/toolrouter/pull/18)
-- `2026-12-23` **tinyhumansai/toolrouter** · [gateway: route_task takes a short task and labelled values](https://github.com/tinyhumansai/toolrouter/pull/17)
-- `2026-12-22` **tinyhumansai/toolrouter** · [0.6.1](https://github.com/tinyhumansai/toolrouter/pull/16)
 <!-- RECENT:END -->
 
 ### 🔭 Interests
